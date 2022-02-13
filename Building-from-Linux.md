@@ -9,4 +9,5 @@ In your go tree:
 Notes:
 * Might need to change src/cmd/go/internal/work/init.go to use shared for Haiku as default for syscall lib. 
 * Deal with src/cmd/internal/browser/browser.go later.
+* Deal with TLS in src/cmd/internal/obj/x86/asm6.go later. (is x86 needed for amd64?)
 
