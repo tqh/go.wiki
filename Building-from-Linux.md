@@ -7,5 +7,5 @@ In your go tree:
 
 
 Notes:
-Might need to change src/cmd/go/internal/work/init.go to use shared for Haiku as default for syscall lib. 
+* Might need to change src/cmd/go/internal/work/init.go to use shared for Haiku as default for syscall lib. 
 
