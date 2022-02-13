@@ -6,3 +6,6 @@ In your go tree:
    You will need to delete this dir between every run.
 
 
+Notes:
+Might need to change src/cmd/go/internal/work/init.go to use shared for Haiku as default for syscall lib. 
+
