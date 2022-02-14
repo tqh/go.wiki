@@ -14,5 +14,6 @@ Notes:
 * src/cmd/link/internal/ld/lib.go looks ok, but take a second look if linking issues.
 * src/cmd/link/internal/ld/outbuf_nofallocate.go is what we use, but we could probably have fallocate?
 * IsHaiku() would be added to src/cmd/link/internal/ld/target.go if needed.
+* src/cmd/link/internal/ld/target.go is also were we decide if we use libc for syscalls.
 
 
