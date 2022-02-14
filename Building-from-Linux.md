@@ -12,5 +12,6 @@ Notes:
 * Deal with TLS in src/cmd/internal/obj/x86/asm6.go later. (is x86 needed for amd64?)
 * Take a second look at src/cmd/internal/objabi/head.go and src/cmd/internal/sys/supported.go especially BuildModeSupported.
 * src/cmd/link/internal/ld/lib.go looks ok, but take a second look if linking issues.
+* src/cmd/link/internal/ld/outbuf_nofallocate.go is what we use, but we could probably have fallocate?
 
 
